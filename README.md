@@ -37,6 +37,9 @@ linux has 100+ operating system.
  #file & directory management command
  cp ->copy.
  mv ->move or rename.
+ wc -> word count.
+ ln ->link.
+ ln -s ->soft link.
  
  #default software command/ file viewing command.
  cat ->opens a text editor.
@@ -53,6 +56,22 @@ linux has 100+ operating system.
  sudo apt update.
  sudo apt upgrade.
  
- 
+*cut -b ->used to cut bites.
+*|tee ->used to copy paste a folder inside a folder.
+*sort ->used to sort in alphabetical order.
+*clear ->used to clear terminal.
+*diff (1st file space 2nd file)-> used to make difference between two files.
 
- filekjnjdnkndknwkjfjnekf
+#login related.
+1) ssh->secure shell.
+*disk usage
+1)df->disk free
+2)du ->disk usage.
+*process
+1) ps
+2) top
+3) fuser
+4) kill ->to kill processes.
+5) nohup
+6) free
+7) vmstat
