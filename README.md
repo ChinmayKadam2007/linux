@@ -42,32 +42,32 @@ linux has 100+ operating system.<br>
  ln -s ->soft link.<br>
  
  #default software command/ file viewing command.<br>
- cat ->opens a text editor.
- nano -> text editor.
- vim ->text editor.
- head -> it shows first 10 lines
- tail -> it shows last 10 lines.
+ cat ->opens a text editor.<br>
+ nano -> text editor.<br>
+ vim ->text editor.<br>
+ head -> it shows first 10 lines<br>
+ tail -> it shows last 10 lines.<br>
 
- #package manager.
- apt ->advanced package tool.
- pacman ->package manager.
- dnf ->dandified yum.
+ #package manager.<br>
+ apt ->advanced package tool.<br>
+ pacman ->package manager.<br>
+ dnf ->dandified yum.<br>
 
- sudo apt update.
- sudo apt upgrade.
+ sudo apt update.<br>
+ sudo apt upgrade.<br>
  
-*cut -b ->used to cut bites.
-*|tee ->used to copy paste a folder inside a folder.
-*sort ->used to sort in alphabetical order.
-*clear ->used to clear terminal.
-*diff (1st file space 2nd file)-> used to make difference between two files.
+*cut -b ->used to cut bites.<br>
+*|tee ->used to copy paste a folder inside a folder.<br>
+*sort ->used to sort in alphabetical order.<br>
+*clear ->used to clear terminal.<br>
+*diff (1st file space 2nd file)-> used to make difference between two files.<br>
 
-#login related.
-1) ssh->secure shell.
-*disk usage
-1)df->disk free
-2)du ->disk usage.
-*process
+#login related.<br>
+1) ssh->secure shell.<br>
+*disk usage<br>
+1)df->disk free<br>
+2)du ->disk usage.<br>
+*process<br>
 1) ps
 2) top
 3) fuser
