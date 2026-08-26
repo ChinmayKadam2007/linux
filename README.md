@@ -1,47 +1,47 @@
-# linux
-basic linux
-#bios->basic software >kernal>os>app.
-#ram->random access memory.
-#rom->read only memory.
-linux is a kernal and ubuntu is an operating system.
-linux has 100+ operating system.
-#linux file handling
+# linux<br>
+basic linux<br>
+#bios->basic software >kernal>os>app.<br>
+#ram->random access memory.<br>
+#rom->read only memory.<br>
+linux is a kernal and ubuntu is an operating system.<br>
+linux has 100+ operating system.<br>
+#linux file handling<br>
             /   ->root 
  ___________|______________
  |        |     |          |
- /home  /user  /directry  /binary
- #path
- relative path->ex:  ../desktop/main.py
- absolute path-> ex  /home/chinmay/desktop/main.py
- #navigation
- pwd->present working directory.
- cd->change dirctory.
- cd .. ->change to parent directory.
- cd ../.. ->change to grandparent directory.
- ls ->list files and folders.
- ls -l ->long list.
- ls -a ->show all files hidden
- ls -la ->hidden files and folder
+ /home  /user  /directry  /binary<br>
+ #path<br>
+ relative path->ex:  ../desktop/main.py<br>
+ absolute path-> ex  /home/chinmay/desktop/main.py<br>
+ #navigation<br>
+ pwd->present working directory.<br>
+ cd->change dirctory.<br>
+ cd .. ->change to parent directory.<br>
+ cd ../.. ->change to grandparent directory.<br>
+ ls ->list files and folders.<br>
+ ls -l ->long list.<br>
+ ls -a ->show all files hidden<br>
+ ls -la ->hidden files and folder<br>
  
- #directory management command.
- mkdir ->make directory.
- rmdir ->remove empty directory.
+ #directory management command.<br>
+ mkdir ->make directory.<br>
+ rmdir ->remove empty directory.<br>
  
- #file manage command.
- touch ->create empty file
- rm ->remove file.
- rm -r -> recursively remove.
- rm -f ->forcefully remove.
- rm -rf ->recursively and forcefully remove.
+ #file manage command.<br>
+ touch ->create empty file<br>
+ rm ->remove file.<br>
+ rm -r -> recursively remove.<br>
+ rm -f ->forcefully remove.<br>
+ rm -rf ->recursively and forcefully remove.<br>
 
- #file & directory management command
- cp ->copy.
- mv ->move or rename.
- wc -> word count.
- ln ->link.
- ln -s ->soft link.
+ #file & directory management command<br>
+ cp ->copy.<br>
+ mv ->move or rename.<br>
+ wc -> word count.<br>
+ ln ->link.<br>
+ ln -s ->soft link.<br>
  
- #default software command/ file viewing command.
+ #default software command/ file viewing command.<br>
  cat ->opens a text editor.
  nano -> text editor.
  vim ->text editor.
