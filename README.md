@@ -75,3 +75,17 @@ linux has 100+ operating system.<br>
 5) nohup
 6) free
 7) vmstat
+
+*system-level commands<br>
+1)uname->shows which kernal you are using.
+2)uptime->shows how long the system is been working.
+3)date->shows date.
+4)who->shows login date & time,whoami->shows user name.
+5)which->shows the path of your programming language.
+6)id->shows user id and details.
+7)sudo->(superuser do).
+8)shutdown
+9)reboot
+10)apt
+
+apt
